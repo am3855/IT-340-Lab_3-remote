@@ -1,0 +1,31 @@
+commit ee25fdcb671fef25057104ab7cd5e20041f537e5
+Author: Ayaan <am3855@njit.edu>
+Date:   Mon Feb 23 22:21:25 2026 -0500
+
+    Revert "created hello.txt"
+    
+    This reverts commit d0dc8ea0d740fde178e7658d55ddaa821a93dd90.
+
+commit d0dc8ea0d740fde178e7658d55ddaa821a93dd90
+Author: Ayaan <am3855@njit.edu>
+Date:   Mon Feb 23 22:19:17 2026 -0500
+
+    created hello.txt
+
+commit 458decbcbaaaf4a33cf964e7bc5567741ff1b708
+Author: Ayaan <am3855@njit.edu>
+Date:   Mon Feb 23 22:17:45 2026 -0500
+
+    Comment to Hostname
+
+commit e9999045fe7685740b65152cec62e6addcccfde9
+Author: Ayaan <am3855@njit.edu>
+Date:   Mon Feb 23 14:21:24 2026 -0500
+
+    changed OS
+
+commit 9338946405bf2fe1ec8f9dd8320c127e607d9971
+Author: Ayaan <am3855@njit.edu>
+Date:   Mon Feb 23 13:55:59 2026 -0500
+
+    First commit
